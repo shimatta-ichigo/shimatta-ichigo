@@ -1,0 +1,75 @@
+# Automated GitHub Metrics SVG powered by lowlighter/metrics
+# Setup: add a Personal Access Token (scopes: read:user, public_repo or repo)
+# under Settings -> Secrets and variables -> Actions as METRICS_TOKEN,
+# then click Actions -> Metrics -> Run workflow once.
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Verify METRICS_TOKEN secret is configured
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          if [ -z "$METRICS_TOKEN" ]; then
+            echo "::error::METRICS_TOKEN secret is missing. Add a GitHub Personal Access Token under Settings -> Secrets and variables -> Actions -> METRICS_TOKEN, then re-run this workflow."
+            exit 1
+          fi
+
+      - name: Render GitHub Metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: shimatta-ichigo
+          filename: github-metrics.svg
+          template: classic
+          # To include full ChrisTitusTech community/activity rows later, change base to:
+          # header, activity, community, repositories, metadata
+          base: header, repositories, metadata
+          config_timezone: Asia/Kuala_Lumpur
+          plugin_languages: yes
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+      - name: Checkout updated repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Enable GitHub Metrics block in README.md on first run
+        run: |
+          if [ -f github-metrics.svg ] && grep -q "<!-- METRICS_SECTION -->" README.md; then
+            python3 - <<'PY'
+          from pathlib import Path
+          p = Path("README.md")
+          block = (
+              "## GitHub Metrics\n\n"
+              "<p align=\"center\">\n"
+              "  <img src=\"./github-metrics.svg\" alt=\"GitHub Metrics\" />\n"
+              "</p>\n"
+          )
+          p.write_text(p.read_text(encoding="utf-8").replace("<!-- METRICS_SECTION -->", block), encoding="utf-8")
+          PY
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Enable GitHub Metrics section in README.md"
+            git push origin main
+          fi
