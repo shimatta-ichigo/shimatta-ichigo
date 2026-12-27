@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  AI &amp; Model Training &middot; Computer Vision &middot; Databases &middot; Embedded Systems
+  AI &amp; Model Training &middot; Computer Vision &middot; Databases &middot; Embedded Systems &middot; Information Security
 </p>
 
 <p align="center">
@@ -13,6 +13,7 @@
   <br />
   <img src="https://img.shields.io/badge/DATABASES-POSTGRESQL%20%C2%B7%20MYSQL%20%C2%B7%20SQLITE-b45309?style=for-the-badge&labelColor=1c1917" alt="Databases" />
   <img src="https://img.shields.io/badge/EMBEDDED-RASPBERRY%20PI%20%C2%B7%20LINUX-dc2626?style=for-the-badge&labelColor=1c1917" alt="Embedded Systems" />
+  <img src="https://img.shields.io/badge/INFOSEC-BURP%20SUITE%20%C2%B7%20WIRESHARK-7c3aed?style=for-the-badge&labelColor=1c1917" alt="Information Security" />
 </p>
 
 ### Programming Languages
@@ -108,6 +109,37 @@
     <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="34" height="34" alt="Git" /><br />
       <sub>Git</sub>
+    </td>
+  </tr>
+</table>
+
+### Information Security &amp; Networking
+
+<table>
+  <tr>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="34" height="34" alt="Burp Suite" /><br />
+      <sub>Burp Suite</sub>
+    </td>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/wireshark/38BDF8" width="34" height="34" alt="Wireshark" /><br />
+      <sub>Wireshark</sub>
+    </td>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="34" height="34" alt="Kali Linux" /><br />
+      <sub>Kali Linux</sub>
+    </td>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/metasploit/2596CD" width="34" height="34" alt="Metasploit" /><br />
+      <sub>Metasploit</sub>
+    </td>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/owasp/E6EDF3" width="34" height="34" alt="OWASP" /><br />
+      <sub>OWASP</sub>
+    </td>
+    <td align="center" width="143">
+      <img src="https://cdn.simpleicons.org/openssl/EF4444" width="34" height="34" alt="OpenSSL" /><br />
+      <sub>OpenSSL</sub>
     </td>
   </tr>
 </table>
