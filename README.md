@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/fath-wordmark.png" alt="Fath Shahril" width="480" />
+  <img src="./assets/fath-wordmark.png" alt="Fath Shahril" width="600" />
 </p>
 
 <p align="center">
