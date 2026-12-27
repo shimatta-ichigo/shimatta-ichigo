@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/BACKEND-FASTAPI%20%C2%B7%20STARLETTE-16a34a?style=for-the-badge&labelColor=1c1917" alt="Backend Frameworks" />
   <br />
   <img src="https://img.shields.io/badge/DATABASES-POSTGRESQL%20%C2%B7%20MYSQL%20%C2%B7%20SQLITE-b45309?style=for-the-badge&labelColor=1c1917" alt="Databases" />
-  <img src="https://img.shields.io/badge/EMBEDDED-STM32%20%C2%B7%20ARDUINO%20%C2%B7%20PI%20%C2%B7%20MICRO%3ABIT-dc2626?style=for-the-badge&labelColor=1c1917" alt="Embedded Systems and Robotics" />
+  <img src="https://img.shields.io/badge/EMBEDDED-STM32%20%C2%B7%20ARDUINO%20%C2%B7%20PI-dc2626?style=for-the-badge&labelColor=1c1917" alt="Embedded Systems and Robotics" />
   <img src="https://img.shields.io/badge/INFOSEC-BURP%20SUITE%20%C2%B7%20WIRESHARK-7c3aed?style=for-the-badge&labelColor=1c1917" alt="Information Security" />
 </p>
 
