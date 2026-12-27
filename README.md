@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  AI &amp; Model Training &middot; Computer Vision &middot; Databases &middot; Embedded Systems &middot; Information Security
+  AI &amp; Model Training &middot; Computer Vision &middot; Embedded &amp; Robotics &middot; Databases &middot; Information Security
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/BACKEND-FASTAPI%20%C2%B7%20STARLETTE-16a34a?style=for-the-badge&labelColor=1c1917" alt="Backend Frameworks" />
   <br />
   <img src="https://img.shields.io/badge/DATABASES-POSTGRESQL%20%C2%B7%20MYSQL%20%C2%B7%20SQLITE-b45309?style=for-the-badge&labelColor=1c1917" alt="Databases" />
-  <img src="https://img.shields.io/badge/EMBEDDED-RASPBERRY%20PI%20%C2%B7%20LINUX-dc2626?style=for-the-badge&labelColor=1c1917" alt="Embedded Systems" />
+  <img src="https://img.shields.io/badge/EMBEDDED-STM32%20%C2%B7%20ARDUINO%20%C2%B7%20PI%20%C2%B7%20MICRO%3ABIT-dc2626?style=for-the-badge&labelColor=1c1917" alt="Embedded Systems and Robotics" />
   <img src="https://img.shields.io/badge/INFOSEC-BURP%20SUITE%20%C2%B7%20WIRESHARK-7c3aed?style=for-the-badge&labelColor=1c1917" alt="Information Security" />
 </p>
 
@@ -20,27 +20,31 @@
 
 <table>
   <tr>
-    <td align="center" width="143">
+    <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="34" height="34" alt="Python" /><br />
       <sub>Python</sub>
     </td>
-    <td align="center" width="143">
+    <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="34" height="34" alt="C / C++" /><br />
       <sub>C / C++</sub>
     </td>
-    <td align="center" width="143">
+    <td align="center" width="122">
+      <img src="https://cdn.simpleicons.org/rust/DEA584" width="34" height="34" alt="Rust" /><br />
+      <sub>Rust</sub>
+    </td>
+    <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="34" height="34" alt="JavaScript" /><br />
       <sub>JavaScript</sub>
     </td>
-    <td align="center" width="143">
+    <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="34" height="34" alt="HTML5" /><br />
       <sub>HTML5</sub>
     </td>
-    <td align="center" width="143">
+    <td align="center" width="122">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="34" height="34" alt="CSS3" /><br />
       <sub>CSS3</sub>
     </td>
-    <td align="center" width="143">
+    <td align="center" width="122">
       <img src="https://cdn.simpleicons.org/gnubash/4EAA25" width="34" height="34" alt="Bash" /><br />
       <sub>Bash</sub>
     </td>
@@ -78,35 +82,54 @@
   </tr>
 </table>
 
-### Frameworks, Databases &amp; Embedded Systems
+### Embedded Systems &amp; Robotics
 
 <table>
   <tr>
-    <td align="center" width="122">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="34" height="34" alt="FastAPI" /><br />
-      <sub>FastAPI</sub>
-    </td>
-    <td align="center" width="122">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" /><br />
-      <sub>PostgreSQL</sub>
-    </td>
-    <td align="center" width="122">
-      <img src="https://cdn.simpleicons.org/mysql/58A6FF" width="34" height="34" alt="MySQL" /><br />
-      <sub>MySQL</sub>
-    </td>
-    <td align="center" width="122">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="34" height="34" alt="SQLite" /><br />
-      <sub>SQLite</sub>
-    </td>
-    <td align="center" width="122">
+    <td align="center" width="171">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" width="34" height="34" alt="Raspberry Pi" /><br />
       <sub>Raspberry Pi</sub>
     </td>
-    <td align="center" width="122">
+    <td align="center" width="171">
+      <img src="https://cdn.simpleicons.org/stmicroelectronics/38BDF8" width="34" height="34" alt="STM32" /><br />
+      <sub>STM32</sub>
+    </td>
+    <td align="center" width="171">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="34" height="34" alt="Arduino" /><br />
+      <sub>Arduino</sub>
+    </td>
+    <td align="center" width="171">
+      <img src="https://cdn.simpleicons.org/microbit/00ED00" width="34" height="34" alt="micro:bit Robotics" /><br />
+      <sub>micro:bit</sub>
+    </td>
+    <td align="center" width="171">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="34" height="34" alt="Linux" /><br />
       <sub>Linux</sub>
     </td>
-    <td align="center" width="122">
+  </tr>
+</table>
+
+### Frameworks, Databases &amp; Tools
+
+<table>
+  <tr>
+    <td align="center" width="171">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="34" height="34" alt="FastAPI" /><br />
+      <sub>FastAPI</sub>
+    </td>
+    <td align="center" width="171">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="34" height="34" alt="PostgreSQL" /><br />
+      <sub>PostgreSQL</sub>
+    </td>
+    <td align="center" width="171">
+      <img src="https://cdn.simpleicons.org/mysql/58A6FF" width="34" height="34" alt="MySQL" /><br />
+      <sub>MySQL</sub>
+    </td>
+    <td align="center" width="171">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="34" height="34" alt="SQLite" /><br />
+      <sub>SQLite</sub>
+    </td>
+    <td align="center" width="171">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="34" height="34" alt="Git" /><br />
       <sub>Git</sub>
     </td>
